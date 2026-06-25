@@ -1,0 +1,2149 @@
+{
+  "meta": {
+    "exam": "CompTIA Security+",
+    "code": "SY0-701",
+    "objectives_version": "5.0",
+    "source": "CompTIA SY0-701 Exam Objectives v5.0 (official blueprint)",
+    "total_questions": 130,
+    "passing_score": "750/900",
+    "domains": {
+      "1.0": {
+        "name": "General Security Concepts",
+        "weight_pct": 12,
+        "questions": 22
+      },
+      "2.0": {
+        "name": "Threats, Vulnerabilities, and Mitigations",
+        "weight_pct": 22,
+        "questions": 26
+      },
+      "3.0": {
+        "name": "Security Architecture",
+        "weight_pct": 18,
+        "questions": 20
+      },
+      "4.0": {
+        "name": "Security Operations",
+        "weight_pct": 28,
+        "questions": 36
+      },
+      "5.0": {
+        "name": "Security Program Management and Oversight",
+        "weight_pct": 20,
+        "questions": 26
+      }
+    },
+    "objectives": {
+      "1.1": "Compare and contrast various types of security controls",
+      "1.2": "Summarize fundamental security concepts",
+      "1.3": "Explain the importance of change management processes and the impact to security",
+      "1.4": "Explain the importance of using appropriate cryptographic solutions",
+      "2.1": "Compare and contrast common threat actors and motivations",
+      "2.2": "Explain common threat vectors and attack surfaces",
+      "2.3": "Explain various types of vulnerabilities",
+      "2.4": "Given a scenario, analyze indicators of malicious activity",
+      "2.5": "Explain the purpose of mitigation techniques used to secure the enterprise",
+      "3.1": "Compare and contrast security implications of different architecture models",
+      "3.2": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "3.3": "Compare and contrast concepts and strategies to protect data",
+      "3.4": "Explain the importance of resilience and recovery in security architecture",
+      "4.1": "Given a scenario, apply common security techniques to computing resources",
+      "4.2": "Explain the security implications of proper hardware, software, and data asset management",
+      "4.3": "Explain various activities associated with vulnerability management",
+      "4.4": "Explain security alerting and monitoring concepts and tools",
+      "4.5": "Given a scenario, modify enterprise capabilities to enhance security",
+      "4.6": "Given a scenario, implement and maintain identity and access management",
+      "4.7": "Explain the importance of automation and orchestration related to secure operations",
+      "4.8": "Explain appropriate incident response activities",
+      "4.9": "Given a scenario, use data sources to support an investigation",
+      "5.1": "Summarize elements of effective security governance",
+      "5.2": "Explain elements of the risk management process",
+      "5.3": "Explain the processes associated with third-party risk assessment and management",
+      "5.4": "Summarize elements of effective security compliance",
+      "5.5": "Explain types and purposes of audits and assessments",
+      "5.6": "Given a scenario, implement security awareness practices"
+    }
+  },
+  "questions": [
+    {
+      "id": "SY0-701-001",
+      "domain": "1.0",
+      "objective": "1.1",
+      "objective_title": "Compare and contrast various types of security controls",
+      "question": "A company installs bollards in front of its data center entrance. Which control category and type does this BEST represent?",
+      "options": [
+        "Technical, preventive",
+        "Physical, preventive",
+        "Operational, detective",
+        "Managerial, deterrent"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Bollards are physical barriers that physically prevent vehicle access, making them a physical control category with a preventive function."
+    },
+    {
+      "id": "SY0-701-002",
+      "domain": "1.0",
+      "objective": "1.1",
+      "objective_title": "Compare and contrast various types of security controls",
+      "question": "Security guards reviewing camera footage after a break-in are functioning as which control type?",
+      "options": [
+        "Preventive",
+        "Detective",
+        "Corrective",
+        "Compensating"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Reviewing footage to identify what happened is detective\u2014it discovers and analyzes events after they occur."
+    },
+    {
+      "id": "SY0-701-003",
+      "domain": "1.0",
+      "objective": "1.1",
+      "objective_title": "Compare and contrast various types of security controls",
+      "question": "An organization cannot patch a legacy system, so it isolates the host on a separate VLAN with strict ACLs. The VLAN isolation is BEST described as which control type?",
+      "options": [
+        "Corrective",
+        "Directive",
+        "Compensating",
+        "Deterrent"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A compensating control is an alternative measure used when the primary control (patching) cannot be implemented."
+    },
+    {
+      "id": "SY0-701-004",
+      "domain": "1.0",
+      "objective": "1.1",
+      "objective_title": "Compare and contrast various types of security controls",
+      "question": "A warning banner stating that systems may be monitored and unauthorized use is prohibited is which control type?",
+      "options": [
+        "Detective",
+        "Deterrent",
+        "Corrective",
+        "Preventive"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A deterrent control discourages a threat actor from attempting an action; a warning banner is a classic deterrent."
+    },
+    {
+      "id": "SY0-701-005",
+      "domain": "1.0",
+      "objective": "1.1",
+      "objective_title": "Compare and contrast various types of security controls",
+      "question": "Company policy requiring annual security awareness training is which control category?",
+      "options": [
+        "Technical",
+        "Physical",
+        "Managerial",
+        "Operational"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Managerial (administrative) controls are policies and procedures that govern behavior; mandated training is administrative/managerial."
+    },
+    {
+      "id": "SY0-701-006",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "Which security principle is violated when an attacker modifies values in a database without authorization?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Non-repudiation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Integrity ensures data is not altered by unauthorized parties; unauthorized modification is an integrity violation."
+    },
+    {
+      "id": "SY0-701-007",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "A digital signature on an email primarily provides which two properties?",
+      "options": [
+        "Confidentiality and availability",
+        "Integrity and non-repudiation",
+        "Availability and authentication",
+        "Confidentiality and tokenization"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A digital signature verifies the message was not altered (integrity) and that the signer cannot deny sending it (non-repudiation)."
+    },
+    {
+      "id": "SY0-701-008",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "In a Zero Trust architecture, which component makes the access decision based on policy?",
+      "options": [
+        "Policy Enforcement Point",
+        "Policy Engine",
+        "Implicit trust zone",
+        "Subject/System"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The Policy Engine evaluates policy and makes the access decision; the Policy Administrator establishes the session and the Policy Enforcement Point enforces it."
+    },
+    {
+      "id": "SY0-701-009",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "Which part of the Zero Trust model actually allows or terminates the connection to a resource?",
+      "options": [
+        "Policy Engine",
+        "Policy Administrator",
+        "Policy Enforcement Point",
+        "Control Plane"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "The Policy Enforcement Point (PEP), part of the data plane, enables, monitors, and terminates connections between subject and resource."
+    },
+    {
+      "id": "SY0-701-010",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "An organization compares its current security posture against a desired framework to find missing controls. What is this called?",
+      "options": [
+        "Penetration test",
+        "Gap analysis",
+        "Risk register",
+        "Attestation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Gap analysis identifies the difference between the current state and a target/desired state of security."
+    },
+    {
+      "id": "SY0-701-011",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "Which deception technology is a single decoy file designed to alert defenders when accessed?",
+      "options": [
+        "Honeypot",
+        "Honeynet",
+        "Honeyfile",
+        "Honeytoken"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A honeyfile is a decoy file; access to it signals possible malicious activity. A honeytoken is decoy data, not necessarily a file."
+    },
+    {
+      "id": "SY0-701-012",
+      "domain": "1.0",
+      "objective": "1.2",
+      "objective_title": "Summarize fundamental security concepts",
+      "question": "An AAA framework's 'accounting' component is responsible for what?",
+      "options": [
+        "Verifying identity",
+        "Granting permissions",
+        "Tracking resource usage and actions",
+        "Encrypting credentials"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Accounting records what an authenticated, authorized user does\u2014resource usage, session data, and actions for auditing."
+    },
+    {
+      "id": "SY0-701-013",
+      "domain": "1.0",
+      "objective": "1.3",
+      "objective_title": "Explain the importance of change management processes and the impact to security",
+      "question": "Before implementing a major firewall change, the team documents how they will revert if it fails. What is this called?",
+      "options": [
+        "Maintenance window",
+        "Backout plan",
+        "Impact analysis",
+        "Standard operating procedure"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A backout plan defines how to roll back a change to a known-good state if the change causes problems."
+    },
+    {
+      "id": "SY0-701-014",
+      "domain": "1.0",
+      "objective": "1.3",
+      "objective_title": "Explain the importance of change management processes and the impact to security",
+      "question": "Why are scheduled maintenance windows important to change management security?",
+      "options": [
+        "They eliminate the need for approvals",
+        "They limit disruption and define when changes may occur",
+        "They remove the need for documentation",
+        "They bypass the impact analysis step"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Maintenance windows constrain changes to approved times, reducing unexpected downtime and coordinating stakeholders."
+    },
+    {
+      "id": "SY0-701-015",
+      "domain": "1.0",
+      "objective": "1.3",
+      "objective_title": "Explain the importance of change management processes and the impact to security",
+      "question": "Updating network diagrams and policies after a change supports which goal?",
+      "options": [
+        "Reducing encryption overhead",
+        "Maintaining accurate documentation for future decisions",
+        "Avoiding the approval process",
+        "Increasing implicit trust"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Keeping diagrams and policies current ensures future change and incident decisions are based on accurate information."
+    },
+    {
+      "id": "SY0-701-016",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "Which cryptographic concept adds random data to a password before hashing to defeat rainbow tables?",
+      "options": [
+        "Key stretching",
+        "Salting",
+        "Tokenization",
+        "Steganography"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Salting adds unique random data to each password before hashing, so identical passwords hash differently and precomputed tables fail."
+    },
+    {
+      "id": "SY0-701-017",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "A wildcard certificate is BEST used to do what?",
+      "options": [
+        "Sign code for multiple developers",
+        "Secure a single fully qualified domain only",
+        "Secure multiple subdomains of one domain",
+        "Replace a certificate revocation list"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A wildcard certificate (e.g., *.example.com) secures multiple subdomains under a single domain."
+    },
+    {
+      "id": "SY0-701-018",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "Which technology stores cryptographic keys in tamper-resistant hardware dedicated to key management for servers?",
+      "options": [
+        "TPM",
+        "HSM",
+        "Secure enclave",
+        "Key escrow"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A Hardware Security Module (HSM) is dedicated tamper-resistant hardware for generating and storing keys, often at enterprise scale. A TPM is typically a per-device chip."
+    },
+    {
+      "id": "SY0-701-019",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "What does OCSP provide that improves on CRLs?",
+      "options": [
+        "Bulk certificate issuance",
+        "Real-time, per-certificate revocation status checks",
+        "Symmetric key exchange",
+        "Automatic key stretching"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The Online Certificate Status Protocol queries the status of a single certificate in real time, avoiding downloading the full revocation list."
+    },
+    {
+      "id": "SY0-701-020",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "Hiding data inside an image file so its existence is concealed is an example of what?",
+      "options": [
+        "Hashing",
+        "Tokenization",
+        "Steganography",
+        "Salting"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Steganography conceals data within other media (e.g., images) so the presence of the hidden data is not obvious."
+    },
+    {
+      "id": "SY0-701-021",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "Which process replaces sensitive data such as a credit card number with a non-sensitive surrogate value mapped in a separate vault?",
+      "options": [
+        "Masking",
+        "Tokenization",
+        "Hashing",
+        "Key escrow"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Tokenization substitutes sensitive data with a token; the mapping is stored separately, so the token has no exploitable value on its own."
+    },
+    {
+      "id": "SY0-701-022",
+      "domain": "1.0",
+      "objective": "1.4",
+      "objective_title": "Explain the importance of using appropriate cryptographic solutions",
+      "question": "A third party holds a copy of an organization's private keys so they can be recovered if lost. This is called what?",
+      "options": [
+        "Root of trust",
+        "Key escrow",
+        "Certificate signing request",
+        "Perfect forward secrecy"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Key escrow stores keys with a trusted party for recovery; it introduces a trust/risk tradeoff."
+    },
+    {
+      "id": "SY0-701-023",
+      "domain": "2.0",
+      "objective": "2.1",
+      "objective_title": "Compare and contrast common threat actors and motivations",
+      "question": "A foreign government sponsors a long-term, well-funded intrusion campaign for espionage. Which threat actor type is this?",
+      "options": [
+        "Hacktivist",
+        "Unskilled attacker",
+        "Nation-state",
+        "Shadow IT"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Nation-state actors are highly resourced and sophisticated, often pursuing espionage and long-term (APT) objectives."
+    },
+    {
+      "id": "SY0-701-024",
+      "domain": "2.0",
+      "objective": "2.1",
+      "objective_title": "Compare and contrast common threat actors and motivations",
+      "question": "Employees deploying an unsanctioned cloud app without IT approval represent which category?",
+      "options": [
+        "Organized crime",
+        "Shadow IT",
+        "Hacktivist",
+        "Nation-state"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Shadow IT is the use of unauthorized hardware, software, or services within an organization without IT/security approval."
+    },
+    {
+      "id": "SY0-701-025",
+      "domain": "2.0",
+      "objective": "2.1",
+      "objective_title": "Compare and contrast common threat actors and motivations",
+      "question": "Which motivation BEST describes a hacktivist defacing a website to promote a cause?",
+      "options": [
+        "Financial gain",
+        "Philosophical/political beliefs",
+        "Blackmail",
+        "War"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Hacktivists are typically driven by philosophical or political beliefs rather than profit."
+    },
+    {
+      "id": "SY0-701-026",
+      "domain": "2.0",
+      "objective": "2.1",
+      "objective_title": "Compare and contrast common threat actors and motivations",
+      "question": "Which attribute most distinguishes a nation-state actor from an unskilled attacker?",
+      "options": [
+        "Internal vs. external",
+        "Level of sophistication and resources/funding",
+        "Use of a web browser",
+        "Geographic location only"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Nation-state actors are characterized by high sophistication and substantial resources/funding compared to unskilled attackers."
+    },
+    {
+      "id": "SY0-701-027",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "An attacker registers 'gooogle.com' to trick users who mistype a URL. This is which technique?",
+      "options": [
+        "Watering hole",
+        "Typosquatting",
+        "Pretexting",
+        "Vishing"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Typosquatting registers domains resembling legitimate ones to exploit user typos."
+    },
+    {
+      "id": "SY0-701-028",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "Compromising a website frequently visited by a target group to infect those visitors is called what?",
+      "options": [
+        "Watering hole attack",
+        "Business email compromise",
+        "Smishing",
+        "Brand impersonation"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "A watering hole attack compromises a site the target population trusts and visits, infecting victims indirectly."
+    },
+    {
+      "id": "SY0-701-029",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "A finance employee receives a spoofed email appearing to come from the CEO requesting an urgent wire transfer. This is BEST described as what?",
+      "options": [
+        "Smishing",
+        "Business email compromise",
+        "Typosquatting",
+        "Vishing"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Business email compromise (BEC) impersonates an executive or trusted party via email to induce fraudulent transactions."
+    },
+    {
+      "id": "SY0-701-030",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "An attacker leaves infected USB drives in a parking lot hoping employees plug them in. Which threat vector is used?",
+      "options": [
+        "Unsecure network",
+        "Removable device",
+        "Open service port",
+        "Default credentials"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Removable devices (e.g., USB drives) are a physical threat vector for introducing malware."
+    },
+    {
+      "id": "SY0-701-031",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "Phishing conducted over voice calls is specifically called what?",
+      "options": [
+        "Smishing",
+        "Vishing",
+        "Pretexting",
+        "Impersonation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Vishing is voice phishing\u2014social engineering performed over a phone/voice call."
+    },
+    {
+      "id": "SY0-701-032",
+      "domain": "2.0",
+      "objective": "2.2",
+      "objective_title": "Explain common threat vectors and attack surfaces",
+      "question": "Which threat vector is introduced when an organization relies on a managed service provider with poor security?",
+      "options": [
+        "Supply chain",
+        "Default credentials",
+        "Open service ports",
+        "Removable device"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "MSPs, vendors, and suppliers are part of the supply chain attack surface; their weaknesses can be inherited by the organization."
+    },
+    {
+      "id": "SY0-701-033",
+      "domain": "2.0",
+      "objective": "2.3",
+      "objective_title": "Explain various types of vulnerabilities",
+      "question": "A program writes more data into a buffer than it can hold, overwriting adjacent memory. This vulnerability is called what?",
+      "options": [
+        "Race condition",
+        "Buffer overflow",
+        "Memory injection",
+        "SQL injection"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A buffer overflow occurs when data exceeds a buffer's capacity and overwrites adjacent memory, potentially allowing code execution."
+    },
+    {
+      "id": "SY0-701-034",
+      "domain": "2.0",
+      "objective": "2.3",
+      "objective_title": "Explain various types of vulnerabilities",
+      "question": "A guest VM exploits a hypervisor flaw to access the host or other VMs. This is which vulnerability?",
+      "options": [
+        "Resource reuse",
+        "VM escape",
+        "Side loading",
+        "Jailbreaking"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "VM escape allows code in a guest VM to break out and interact with the hypervisor or host, a serious virtualization risk."
+    },
+    {
+      "id": "SY0-701-035",
+      "domain": "2.0",
+      "objective": "2.3",
+      "objective_title": "Explain various types of vulnerabilities",
+      "question": "A flaw that is unknown to the vendor and has no available patch is called what?",
+      "options": [
+        "Legacy vulnerability",
+        "Misconfiguration",
+        "Zero-day",
+        "End-of-life"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A zero-day vulnerability is unknown to the vendor with no patch available, giving defenders 'zero days' to prepare."
+    },
+    {
+      "id": "SY0-701-036",
+      "domain": "2.0",
+      "objective": "2.3",
+      "objective_title": "Explain various types of vulnerabilities",
+      "question": "Installing apps from outside an official app store on a mobile device is called what?",
+      "options": [
+        "Jailbreaking",
+        "Side loading",
+        "Resource reuse",
+        "Memory injection"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Side loading installs applications from unofficial sources, bypassing app-store vetting and increasing risk."
+    },
+    {
+      "id": "SY0-701-037",
+      "domain": "2.0",
+      "objective": "2.3",
+      "objective_title": "Explain various types of vulnerabilities",
+      "question": "Two operations rely on the state of a resource between a check and its use, creating a TOC/TOU flaw. This is which class of vulnerability?",
+      "options": [
+        "Buffer overflow",
+        "Race condition",
+        "Cross-site scripting",
+        "Misconfiguration"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A race condition, specifically time-of-check to time-of-use (TOC/TOU), arises when state changes between validation and use."
+    },
+    {
+      "id": "SY0-701-038",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "Logs show a user authenticating from New York and then from Tokyo eight minutes later. Which indicator is this?",
+      "options": [
+        "Account lockout",
+        "Impossible travel",
+        "Out-of-cycle logging",
+        "Blocked content"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Impossible travel flags logins from geographically distant locations within a time too short to physically travel."
+    },
+    {
+      "id": "SY0-701-039",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "Malware that encrypts files and demands payment for a decryption key is which type?",
+      "options": [
+        "Spyware",
+        "Ransomware",
+        "Rootkit",
+        "Bloatware"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Ransomware encrypts or locks data and demands payment (ransom) for restoration."
+    },
+    {
+      "id": "SY0-701-040",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "Malicious code set to execute when a specific condition (such as a date) is met is called what?",
+      "options": [
+        "Worm",
+        "Logic bomb",
+        "Trojan",
+        "Keylogger"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A logic bomb is dormant code that triggers when predefined conditions are satisfied."
+    },
+    {
+      "id": "SY0-701-041",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "A SOC notices that security logs for a critical server suddenly stopped being generated. This indicator is BEST described as what?",
+      "options": [
+        "Concurrent session usage",
+        "Missing logs",
+        "Resource consumption",
+        "Account lockout"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Missing logs can indicate tampering or an attacker covering tracks and is a key indicator of malicious activity."
+    },
+    {
+      "id": "SY0-701-042",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "Software bundled with a new laptop that the user did not request and that degrades performance is called what?",
+      "options": [
+        "Rootkit",
+        "Bloatware",
+        "Worm",
+        "Spyware"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Bloatware is unwanted preinstalled software that consumes resources without providing value the user sought."
+    },
+    {
+      "id": "SY0-701-043",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "Which malware self-replicates and spreads across networks without user interaction?",
+      "options": [
+        "Virus",
+        "Worm",
+        "Trojan",
+        "Logic bomb"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A worm self-propagates across systems/networks without requiring a host file or user action, unlike a virus."
+    },
+    {
+      "id": "SY0-701-044",
+      "domain": "2.0",
+      "objective": "2.4",
+      "objective_title": "Given a scenario, analyze indicators of malicious activity",
+      "question": "An attacker captures an authentication token and resends it later to gain access. Which attack is this?",
+      "options": [
+        "Downgrade",
+        "Credential replay",
+        "Collision",
+        "Directory traversal"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A replay/credential replay attack reuses captured authentication data to impersonate the victim."
+    },
+    {
+      "id": "SY0-701-045",
+      "domain": "2.0",
+      "objective": "2.5",
+      "objective_title": "Explain the purpose of mitigation techniques used to secure the enterprise",
+      "question": "Dividing a network into smaller zones to limit lateral movement is which mitigation technique?",
+      "options": [
+        "Patching",
+        "Segmentation",
+        "Decommissioning",
+        "Encryption"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Segmentation isolates parts of the network, restricting an attacker's lateral movement and limiting blast radius."
+    },
+    {
+      "id": "SY0-701-046",
+      "domain": "2.0",
+      "objective": "2.5",
+      "objective_title": "Explain the purpose of mitigation techniques used to secure the enterprise",
+      "question": "Granting users only the access required to perform their job is which principle?",
+      "options": [
+        "Configuration enforcement",
+        "Least privilege",
+        "Isolation",
+        "Monitoring"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Least privilege limits each user/process to the minimum access necessary, reducing potential damage."
+    },
+    {
+      "id": "SY0-701-047",
+      "domain": "2.0",
+      "objective": "2.5",
+      "objective_title": "Explain the purpose of mitigation techniques used to secure the enterprise",
+      "question": "Which hardening technique blocks unused network services from accepting connections?",
+      "options": [
+        "Disabling ports/protocols",
+        "Installing endpoint protection",
+        "Default password changes",
+        "Host-based firewall logging"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "Disabling unnecessary ports and protocols reduces the attack surface by removing unused entry points."
+    },
+    {
+      "id": "SY0-701-048",
+      "domain": "2.0",
+      "objective": "2.5",
+      "objective_title": "Explain the purpose of mitigation techniques used to secure the enterprise",
+      "question": "Maintaining an application allow list achieves what security outcome?",
+      "options": [
+        "Permits any signed software",
+        "Allows only explicitly approved software to run",
+        "Blocks only known malware hashes",
+        "Encrypts application data at rest"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An application allow list permits only explicitly approved executables to run, blocking everything else by default."
+    },
+    {
+      "id": "SY0-701-049",
+      "domain": "3.0",
+      "objective": "3.1",
+      "objective_title": "Compare and contrast security implications of different architecture models",
+      "question": "Which cloud concept defines which security tasks belong to the provider versus the customer?",
+      "options": [
+        "Infrastructure as code",
+        "Responsibility matrix",
+        "Serverless computing",
+        "Microservices"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The shared responsibility matrix clarifies which controls the cloud provider manages and which the customer manages."
+    },
+    {
+      "id": "SY0-701-050",
+      "domain": "3.0",
+      "objective": "3.1",
+      "objective_title": "Compare and contrast security implications of different architecture models",
+      "question": "An architecture that runs application functions without managing servers, billed per execution, is called what?",
+      "options": [
+        "Containerization",
+        "Serverless",
+        "On-premises",
+        "SCADA"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Serverless computing runs code on demand without the customer managing underlying servers; you pay per execution."
+    },
+    {
+      "id": "SY0-701-051",
+      "domain": "3.0",
+      "objective": "3.1",
+      "objective_title": "Compare and contrast security implications of different architecture models",
+      "question": "Which environment is physically separated from all other networks to maximize isolation?",
+      "options": [
+        "Logical segmentation",
+        "Air-gapped",
+        "Software-defined networking",
+        "Hybrid cloud"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An air-gapped network is physically isolated, with no network connection to other systems, providing strong isolation."
+    },
+    {
+      "id": "SY0-701-052",
+      "domain": "3.0",
+      "objective": "3.1",
+      "objective_title": "Compare and contrast security implications of different architecture models",
+      "question": "What is the PRIMARY security concern with ICS/SCADA and embedded systems?",
+      "options": [
+        "They are easy to patch frequently",
+        "They often cannot be patched or have long patch cycles",
+        "They use only modern TLS 1.3",
+        "They have unlimited compute"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "ICS/SCADA, RTOS, and embedded systems frequently have inability-to-patch or limited patch availability, complicating security."
+    },
+    {
+      "id": "SY0-701-053",
+      "domain": "3.0",
+      "objective": "3.1",
+      "objective_title": "Compare and contrast security implications of different architecture models",
+      "question": "Defining and provisioning infrastructure through machine-readable configuration files is called what?",
+      "options": [
+        "Microservices",
+        "Infrastructure as code (IaC)",
+        "Containerization",
+        "Serverless"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Infrastructure as code manages and provisions infrastructure via code/configuration, improving consistency and repeatability."
+    },
+    {
+      "id": "SY0-701-054",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "A firewall configured to block all traffic when it fails is operating in which failure mode?",
+      "options": [
+        "Fail-open",
+        "Fail-closed",
+        "Inline",
+        "Tap/monitor"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Fail-closed (fail-secure) denies traffic on failure, prioritizing security over availability."
+    },
+    {
+      "id": "SY0-701-055",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "Which device sits inline and can actively block malicious traffic in real time?",
+      "options": [
+        "IDS",
+        "IPS",
+        "Tap",
+        "Proxy cache"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An Intrusion Prevention System (IPS) is placed inline and can drop/block malicious traffic, unlike an IDS which only detects/alerts."
+    },
+    {
+      "id": "SY0-701-056",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "Which firewall type inspects traffic at the application layer and can include deep packet inspection and intrusion prevention?",
+      "options": [
+        "Layer 4 firewall",
+        "Next-generation firewall (NGFW)",
+        "Packet-filtering firewall",
+        "Stateless firewall"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An NGFW operates at Layer 7 with capabilities like application awareness, DPI, and integrated IPS."
+    },
+    {
+      "id": "SY0-701-057",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "A hardened host placed in a screened subnet to provide controlled administrative access to internal systems is called a what?",
+      "options": [
+        "Load balancer",
+        "Jump server",
+        "WAF",
+        "Proxy server"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A jump server (jump box) is a hardened intermediary used to securely access and manage devices in a separate zone."
+    },
+    {
+      "id": "SY0-701-058",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "Which port-security standard provides authentication for devices connecting to a switch port?",
+      "options": [
+        "802.1X",
+        "TLS",
+        "IPSec",
+        "SD-WAN"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "IEEE 802.1X provides port-based network access control, authenticating devices before granting network access."
+    },
+    {
+      "id": "SY0-701-059",
+      "domain": "3.0",
+      "objective": "3.2",
+      "objective_title": "Given a scenario, apply security principles to secure enterprise infrastructure",
+      "question": "Which technology combines networking and security functions (such as SD-WAN, SWG, CASB, and ZTNA) delivered from the cloud?",
+      "options": [
+        "IPSec",
+        "SASE",
+        "UTM",
+        "WAF"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Secure Access Service Edge (SASE) converges network and security services delivered as a cloud model."
+    },
+    {
+      "id": "SY0-701-060",
+      "domain": "3.0",
+      "objective": "3.3",
+      "objective_title": "Compare and contrast concepts and strategies to protect data",
+      "question": "Encrypting a hard drive protects data in which state?",
+      "options": [
+        "Data in transit",
+        "Data at rest",
+        "Data in use",
+        "Data in motion"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Full-disk/volume encryption protects data at rest\u2014data stored on media that is not actively moving or being processed."
+    },
+    {
+      "id": "SY0-701-061",
+      "domain": "3.0",
+      "objective": "3.3",
+      "objective_title": "Compare and contrast concepts and strategies to protect data",
+      "question": "Replacing characters in a displayed account number with asterisks except the last four digits is which technique?",
+      "options": [
+        "Tokenization",
+        "Masking",
+        "Hashing",
+        "Encryption"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Data masking obscures portions of data (e.g., showing only the last four digits) while preserving format for display."
+    },
+    {
+      "id": "SY0-701-062",
+      "domain": "3.0",
+      "objective": "3.3",
+      "objective_title": "Compare and contrast concepts and strategies to protect data",
+      "question": "The requirement that data is subject to the laws of the country where it is stored is called what?",
+      "options": [
+        "Geolocation",
+        "Data sovereignty",
+        "Data classification",
+        "Segmentation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Data sovereignty means data is governed by the legal jurisdiction in which it physically resides."
+    },
+    {
+      "id": "SY0-701-063",
+      "domain": "3.0",
+      "objective": "3.3",
+      "objective_title": "Compare and contrast concepts and strategies to protect data",
+      "question": "Which data classification is MOST appropriate for an organization's unreleased product designs that provide competitive advantage?",
+      "options": [
+        "Public",
+        "Trade secret",
+        "Regulated",
+        "Non-human-readable"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Trade secret data is proprietary information providing competitive advantage and warrants strong protection."
+    },
+    {
+      "id": "SY0-701-064",
+      "domain": "3.0",
+      "objective": "3.4",
+      "objective_title": "Explain the importance of resilience and recovery in security architecture",
+      "question": "A recovery site that has hardware and connectivity but requires data restoration and configuration before use is which type?",
+      "options": [
+        "Hot site",
+        "Cold site",
+        "Warm site",
+        "Mobile site"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A warm site has infrastructure in place but needs data and final configuration before becoming operational, balancing cost and recovery time."
+    },
+    {
+      "id": "SY0-701-065",
+      "domain": "3.0",
+      "objective": "3.4",
+      "objective_title": "Explain the importance of resilience and recovery in security architecture",
+      "question": "Which testing method walks stakeholders through a disaster scenario via discussion without affecting production systems?",
+      "options": [
+        "Failover test",
+        "Tabletop exercise",
+        "Parallel processing",
+        "Simulation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A tabletop exercise is a discussion-based walkthrough of a scenario, low-impact and used to validate plans."
+    },
+    {
+      "id": "SY0-701-066",
+      "domain": "3.0",
+      "objective": "3.4",
+      "objective_title": "Explain the importance of resilience and recovery in security architecture",
+      "question": "Keeping near-real-time copies of data at a secondary location is BEST described as what?",
+      "options": [
+        "Snapshot",
+        "Replication",
+        "Journaling",
+        "Tabletop exercise"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Replication continuously copies data to another location/system, supporting high availability and recovery."
+    },
+    {
+      "id": "SY0-701-067",
+      "domain": "3.0",
+      "objective": "3.4",
+      "objective_title": "Explain the importance of resilience and recovery in security architecture",
+      "question": "Which power device provides immediate short-term battery backup to ride out brief outages and allow graceful shutdown?",
+      "options": [
+        "Generator",
+        "UPS",
+        "PDU",
+        "HVAC"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An Uninterruptible Power Supply (UPS) provides instant battery power during outages; generators handle longer-term power."
+    },
+    {
+      "id": "SY0-701-068",
+      "domain": "3.0",
+      "objective": "3.4",
+      "objective_title": "Explain the importance of resilience and recovery in security architecture",
+      "question": "Running production workloads across different hardware vendors and operating systems to avoid a single common flaw is called what?",
+      "options": [
+        "Capacity planning",
+        "Platform diversity",
+        "Journaling",
+        "Load balancing"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Platform diversity reduces the risk that a single vulnerability or vendor failure affects the entire environment."
+    },
+    {
+      "id": "SY0-701-069",
+      "domain": "4.0",
+      "objective": "4.1",
+      "objective_title": "Given a scenario, apply common security techniques to computing resources",
+      "question": "Establishing, deploying, and maintaining a known-good configuration standard for systems is called what?",
+      "options": [
+        "Sandboxing",
+        "Secure baseline",
+        "Code signing",
+        "Input validation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A secure baseline is a standardized, known-good configuration that is established, deployed, and maintained across systems."
+    },
+    {
+      "id": "SY0-701-070",
+      "domain": "4.0",
+      "objective": "4.1",
+      "objective_title": "Given a scenario, apply common security techniques to computing resources",
+      "question": "Which mobile deployment model lets employees use personal devices for work, raising data-separation concerns?",
+      "options": [
+        "COPE",
+        "CYOD",
+        "BYOD",
+        "MDM"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Bring Your Own Device (BYOD) uses employee-owned devices for work, complicating control and data separation."
+    },
+    {
+      "id": "SY0-701-071",
+      "domain": "4.0",
+      "objective": "4.1",
+      "objective_title": "Given a scenario, apply common security techniques to computing resources",
+      "question": "A wireless site survey and heat map are primarily used to do what?",
+      "options": [
+        "Encrypt wireless traffic",
+        "Plan AP placement and coverage",
+        "Authenticate users via RADIUS",
+        "Sign application code"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Site surveys and heat maps assess signal coverage and interference to optimize wireless access point placement."
+    },
+    {
+      "id": "SY0-701-072",
+      "domain": "4.0",
+      "objective": "4.1",
+      "objective_title": "Given a scenario, apply common security techniques to computing resources",
+      "question": "Which wireless security protocol is the current standard offering SAE for stronger key exchange?",
+      "options": [
+        "WEP",
+        "WPA",
+        "WPA2",
+        "WPA3"
+      ],
+      "answer": 3,
+      "answer_letter": "D",
+      "explanation": "WPA3 is the current standard and introduces Simultaneous Authentication of Equals (SAE), improving on WPA2's handshake."
+    },
+    {
+      "id": "SY0-701-073",
+      "domain": "4.0",
+      "objective": "4.1",
+      "objective_title": "Given a scenario, apply common security techniques to computing resources",
+      "question": "Running untrusted code in an isolated environment to observe its behavior is called what?",
+      "options": [
+        "Code signing",
+        "Sandboxing",
+        "Input validation",
+        "Static analysis"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Sandboxing executes code in an isolated environment so it cannot affect the host, useful for analyzing untrusted software."
+    },
+    {
+      "id": "SY0-701-074",
+      "domain": "4.0",
+      "objective": "4.2",
+      "objective_title": "Explain the security implications of proper hardware, software, and data asset management",
+      "question": "Securely wiping data from a drive before it leaves the organization is part of which process?",
+      "options": [
+        "Enumeration",
+        "Sanitization",
+        "Acquisition",
+        "Classification"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Sanitization removes data from media so it cannot be recovered, a key part of disposal/decommissioning."
+    },
+    {
+      "id": "SY0-701-075",
+      "domain": "4.0",
+      "objective": "4.2",
+      "objective_title": "Explain the security implications of proper hardware, software, and data asset management",
+      "question": "Maintaining an accurate inventory and enumeration of assets primarily supports what?",
+      "options": [
+        "Faster encryption",
+        "Knowing what must be protected and tracked",
+        "Eliminating change management",
+        "Reducing password length"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Asset tracking via inventory/enumeration ensures the organization knows what exists so it can be secured and accounted for."
+    },
+    {
+      "id": "SY0-701-076",
+      "domain": "4.0",
+      "objective": "4.3",
+      "objective_title": "Explain various activities associated with vulnerability management",
+      "question": "A vulnerability scanner reports a flaw that does not actually exist on the system. This result is a what?",
+      "options": [
+        "False negative",
+        "False positive",
+        "True positive",
+        "Zero-day"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A false positive is an alert for a condition that is not actually present; it must be confirmed and tuned out."
+    },
+    {
+      "id": "SY0-701-077",
+      "domain": "4.0",
+      "objective": "4.3",
+      "objective_title": "Explain various activities associated with vulnerability management",
+      "question": "Which scoring system produces a numeric severity rating used to prioritize vulnerabilities?",
+      "options": [
+        "CVE",
+        "CVSS",
+        "OSINT",
+        "SCAP"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The Common Vulnerability Scoring System (CVSS) provides a 0\u201310 severity score to help prioritize remediation; CVE is the identifier."
+    },
+    {
+      "id": "SY0-701-078",
+      "domain": "4.0",
+      "objective": "4.3",
+      "objective_title": "Explain various activities associated with vulnerability management",
+      "question": "An organization pays external researchers for responsibly disclosed vulnerabilities. This program is called what?",
+      "options": [
+        "Penetration test",
+        "Bug bounty program",
+        "System audit",
+        "Package monitoring"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A bug bounty program rewards external researchers for responsibly reporting vulnerabilities."
+    },
+    {
+      "id": "SY0-701-079",
+      "domain": "4.0",
+      "objective": "4.3",
+      "objective_title": "Explain various activities associated with vulnerability management",
+      "question": "After patching, the team runs the scanner again to confirm the flaw is gone. This step is called what?",
+      "options": [
+        "Exception",
+        "Rescanning (validation of remediation)",
+        "Segmentation",
+        "Risk transfer"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Rescanning validates that remediation succeeded and the vulnerability is no longer present."
+    },
+    {
+      "id": "SY0-701-080",
+      "domain": "4.0",
+      "objective": "4.3",
+      "objective_title": "Explain various activities associated with vulnerability management",
+      "question": "A formally accepted decision to not remediate a specific finding, with documented justification, is called what?",
+      "options": [
+        "False positive",
+        "Exception/exemption",
+        "Compensating control",
+        "Patch"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Exceptions and exemptions formally document accepted risk where remediation is deferred or declined."
+    },
+    {
+      "id": "SY0-701-081",
+      "domain": "4.0",
+      "objective": "4.4",
+      "objective_title": "Explain security alerting and monitoring concepts and tools",
+      "question": "Which tool aggregates and correlates log data from many sources to support detection and alerting?",
+      "options": [
+        "DLP",
+        "SIEM",
+        "Antivirus",
+        "SNMP trap"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A Security Information and Event Management (SIEM) system aggregates, correlates, and analyzes logs for alerting and investigation."
+    },
+    {
+      "id": "SY0-701-082",
+      "domain": "4.0",
+      "objective": "4.4",
+      "objective_title": "Explain security alerting and monitoring concepts and tools",
+      "question": "Reducing noisy or low-value alerts so analysts focus on meaningful ones is called what?",
+      "options": [
+        "Quarantine",
+        "Alert tuning",
+        "Archiving",
+        "Log aggregation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Alert tuning adjusts rules/thresholds to reduce false positives and alert fatigue."
+    },
+    {
+      "id": "SY0-701-083",
+      "domain": "4.0",
+      "objective": "4.4",
+      "objective_title": "Explain security alerting and monitoring concepts and tools",
+      "question": "Which technology specifically aims to prevent sensitive data from leaving the organization?",
+      "options": [
+        "DLP",
+        "SIEM",
+        "NetFlow",
+        "SCAP"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "Data Loss Prevention (DLP) monitors and blocks unauthorized exfiltration of sensitive data."
+    },
+    {
+      "id": "SY0-701-084",
+      "domain": "4.0",
+      "objective": "4.4",
+      "objective_title": "Explain security alerting and monitoring concepts and tools",
+      "question": "NetFlow data is primarily used to analyze what?",
+      "options": [
+        "File integrity changes",
+        "Network traffic flows and volume",
+        "Password complexity",
+        "Certificate revocation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "NetFlow records metadata about network conversations (flows), useful for traffic analysis and anomaly detection."
+    },
+    {
+      "id": "SY0-701-085",
+      "domain": "4.0",
+      "objective": "4.5",
+      "objective_title": "Given a scenario, modify enterprise capabilities to enhance security",
+      "question": "Which email authentication mechanism specifies which mail servers may send for a domain via DNS records?",
+      "options": [
+        "DKIM",
+        "SPF",
+        "DMARC",
+        "S/MIME"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Sender Policy Framework (SPF) publishes authorized sending hosts in DNS to combat spoofing."
+    },
+    {
+      "id": "SY0-701-086",
+      "domain": "4.0",
+      "objective": "4.5",
+      "objective_title": "Given a scenario, modify enterprise capabilities to enhance security",
+      "question": "Which mechanism uses a policy to tell receivers how to handle mail failing SPF or DKIM and provides reporting?",
+      "options": [
+        "DMARC",
+        "DKIM",
+        "SPF",
+        "SASE"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "DMARC builds on SPF and DKIM, defining policy (none/quarantine/reject) for failures and providing reporting."
+    },
+    {
+      "id": "SY0-701-087",
+      "domain": "4.0",
+      "objective": "4.5",
+      "objective_title": "Given a scenario, modify enterprise capabilities to enhance security",
+      "question": "Endpoint Detection and Response (EDR) primarily provides what capability?",
+      "options": [
+        "Encrypting data at rest only",
+        "Continuous endpoint monitoring, detection, and response",
+        "DNS record signing",
+        "Wireless heat mapping"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "EDR continuously monitors endpoints to detect, investigate, and respond to threats, often with automated containment."
+    },
+    {
+      "id": "SY0-701-088",
+      "domain": "4.0",
+      "objective": "4.5",
+      "objective_title": "Given a scenario, modify enterprise capabilities to enhance security",
+      "question": "Which Linux mechanism enforces mandatory access control policies on processes and files?",
+      "options": [
+        "Group Policy",
+        "SELinux",
+        "SPF",
+        "OAuth"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "SELinux (Security-Enhanced Linux) enforces mandatory access control, confining processes per policy."
+    },
+    {
+      "id": "SY0-701-089",
+      "domain": "4.0",
+      "objective": "4.5",
+      "objective_title": "Given a scenario, modify enterprise capabilities to enhance security",
+      "question": "Filtering DNS requests to block resolution of known-malicious domains is called what?",
+      "options": [
+        "File integrity monitoring",
+        "DNS filtering",
+        "NAC",
+        "Code signing"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "DNS filtering blocks or redirects requests to malicious or disallowed domains at the resolution layer."
+    },
+    {
+      "id": "SY0-701-090",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "Which access control model assigns permissions based on a user's job function?",
+      "options": [
+        "Discretionary access control",
+        "Role-based access control",
+        "Mandatory access control",
+        "Rule-based access control"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Role-Based Access Control (RBAC) grants permissions according to roles tied to job functions."
+    },
+    {
+      "id": "SY0-701-091",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "In which model does a central authority assign access based on classification labels and clearances?",
+      "options": [
+        "Discretionary access control (DAC)",
+        "Mandatory access control (MAC)",
+        "Role-based access control (RBAC)",
+        "Attribute-based access control (ABAC)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Mandatory Access Control (MAC) uses labels/clearances set by a central authority; users cannot change permissions."
+    },
+    {
+      "id": "SY0-701-092",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "Which authentication factor is 'something you are'?",
+      "options": [
+        "A hardware token",
+        "A password",
+        "A fingerprint",
+        "A smart card"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Biometrics such as a fingerprint are 'something you are.' Tokens/smart cards are 'something you have'; passwords are 'something you know.'"
+    },
+    {
+      "id": "SY0-701-093",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "Which SSO standard is an XML-based framework for exchanging authentication and authorization data between parties?",
+      "options": [
+        "OAuth",
+        "SAML",
+        "LDAP",
+        "RADIUS"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Security Assertion Markup Language (SAML) is an XML-based standard for federated authentication/authorization."
+    },
+    {
+      "id": "SY0-701-094",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "A PAM feature that grants elevated rights only for a limited time when needed is called what?",
+      "options": [
+        "Password vaulting",
+        "Just-in-time permissions",
+        "Federation",
+        "Attestation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Just-in-time (JIT) permissions provide temporary elevated access only when required, reducing standing privilege."
+    },
+    {
+      "id": "SY0-701-095",
+      "domain": "4.0",
+      "objective": "4.6",
+      "objective_title": "Given a scenario, implement and maintain identity and access management",
+      "question": "Which approach eliminates traditional passwords in favor of methods like biometrics or security keys?",
+      "options": [
+        "Password complexity",
+        "Passwordless authentication",
+        "Password expiration",
+        "Key escrow"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Passwordless authentication removes passwords, relying on factors such as biometrics, hardware security keys, or device-bound credentials."
+    },
+    {
+      "id": "SY0-701-096",
+      "domain": "4.0",
+      "objective": "4.7",
+      "objective_title": "Explain the importance of automation and orchestration related to secure operations",
+      "question": "Which benefit of automation describes performing repetitive tasks faster and more consistently than humans?",
+      "options": [
+        "Technical debt",
+        "Efficiency and time saving",
+        "Single point of failure",
+        "Complexity"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Automation improves efficiency/time saving by executing repeatable tasks quickly and consistently."
+    },
+    {
+      "id": "SY0-701-097",
+      "domain": "4.0",
+      "objective": "4.7",
+      "objective_title": "Explain the importance of automation and orchestration related to secure operations",
+      "question": "Automated 'guard rails' in orchestration are intended to do what?",
+      "options": [
+        "Increase technical debt",
+        "Enforce policy limits so automation stays within safe boundaries",
+        "Disable all logging",
+        "Replace incident response"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Guard rails constrain automated actions within defined safe limits to prevent unintended or unsafe operations."
+    },
+    {
+      "id": "SY0-701-098",
+      "domain": "4.0",
+      "objective": "4.7",
+      "objective_title": "Explain the importance of automation and orchestration related to secure operations",
+      "question": "Which is a notable risk of heavy automation and orchestration?",
+      "options": [
+        "Improved reaction time",
+        "Single point of failure if the platform breaks",
+        "Workforce multiplication",
+        "Enforced baselines"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Over-reliance on a single automation platform can create a single point of failure and introduce supportability concerns."
+    },
+    {
+      "id": "SY0-701-099",
+      "domain": "4.0",
+      "objective": "4.8",
+      "objective_title": "Explain appropriate incident response activities",
+      "question": "Place the standard incident response phases in order. Which sequence is correct?",
+      "options": [
+        "Detection, Preparation, Analysis, Recovery, Containment, Eradication, Lessons learned",
+        "Preparation, Detection, Analysis, Containment, Eradication, Recovery, Lessons learned",
+        "Preparation, Containment, Detection, Analysis, Recovery, Eradication, Lessons learned",
+        "Analysis, Preparation, Detection, Containment, Recovery, Eradication, Lessons learned"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The SY0-701 IR process is Preparation, Detection, Analysis, Containment, Eradication, Recovery, and Lessons learned."
+    },
+    {
+      "id": "SY0-701-100",
+      "domain": "4.0",
+      "objective": "4.8",
+      "objective_title": "Explain appropriate incident response activities",
+      "question": "Preserving evidence by documenting who handled it and when establishes what?",
+      "options": [
+        "Legal hold",
+        "Chain of custody",
+        "E-discovery",
+        "Root cause analysis"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Chain of custody documents the handling, transfer, and storage of evidence to maintain its integrity and admissibility."
+    },
+    {
+      "id": "SY0-701-101",
+      "domain": "4.0",
+      "objective": "4.8",
+      "objective_title": "Explain appropriate incident response activities",
+      "question": "A directive to preserve all data potentially relevant to litigation is called a what?",
+      "options": [
+        "E-discovery",
+        "Legal hold",
+        "Tabletop exercise",
+        "Acquisition"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A legal hold requires preserving relevant information so it is not altered or destroyed during litigation."
+    },
+    {
+      "id": "SY0-701-102",
+      "domain": "4.0",
+      "objective": "4.8",
+      "objective_title": "Explain appropriate incident response activities",
+      "question": "Proactively searching environments for undetected threats based on hypotheses is called what?",
+      "options": [
+        "Root cause analysis",
+        "Threat hunting",
+        "Eradication",
+        "Containment"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Threat hunting proactively looks for malicious activity that automated tools may have missed."
+    },
+    {
+      "id": "SY0-701-103",
+      "domain": "4.0",
+      "objective": "4.9",
+      "objective_title": "Given a scenario, use data sources to support an investigation",
+      "question": "During an investigation, which data source captures the full content of network traffic for deep analysis?",
+      "options": [
+        "NetFlow summary",
+        "Packet capture",
+        "Dashboard",
+        "Automated report"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Packet captures (PCAP) record full traffic content, enabling detailed forensic analysis beyond flow metadata."
+    },
+    {
+      "id": "SY0-701-104",
+      "domain": "4.0",
+      "objective": "4.9",
+      "objective_title": "Given a scenario, use data sources to support an investigation",
+      "question": "Which log type would BEST show whether a specific user account successfully authenticated to a Windows host?",
+      "options": [
+        "Firewall logs",
+        "OS-specific security logs",
+        "NetFlow",
+        "DNS logs"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "OS-specific security logs (e.g., Windows Security event log) record authentication and access events on the host."
+    },
+    {
+      "id": "SY0-701-105",
+      "domain": "5.0",
+      "objective": "5.1",
+      "objective_title": "Summarize elements of effective security governance",
+      "question": "Which governance document is a high-level, mandatory statement of management intent?",
+      "options": [
+        "Procedure",
+        "Policy",
+        "Guideline",
+        "Playbook"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A policy is a mandatory, high-level statement of management intent; procedures and guidelines support it."
+    },
+    {
+      "id": "SY0-701-106",
+      "domain": "5.0",
+      "objective": "5.1",
+      "objective_title": "Summarize elements of effective security governance",
+      "question": "A step-by-step incident response runbook is BEST classified as a what?",
+      "options": [
+        "Standard",
+        "Guideline",
+        "Playbook/procedure",
+        "Policy"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Playbooks/procedures provide detailed step-by-step instructions to carry out a process such as incident response."
+    },
+    {
+      "id": "SY0-701-107",
+      "domain": "5.0",
+      "objective": "5.1",
+      "objective_title": "Summarize elements of effective security governance",
+      "question": "In data governance, the entity that determines the purpose and means of processing personal data is the what?",
+      "options": [
+        "Processor",
+        "Custodian",
+        "Controller/owner",
+        "Steward"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "The data controller (owner) decides why and how data is processed; the processor acts on the controller's behalf."
+    },
+    {
+      "id": "SY0-701-108",
+      "domain": "5.0",
+      "objective": "5.1",
+      "objective_title": "Summarize elements of effective security governance",
+      "question": "Which governance element is a recommended but non-mandatory best practice?",
+      "options": [
+        "Policy",
+        "Standard",
+        "Guideline",
+        "Procedure"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Guidelines are recommended, non-mandatory practices; policies and standards are mandatory."
+    },
+    {
+      "id": "SY0-701-109",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "Single Loss Expectancy (SLE) is calculated as which of the following?",
+      "options": [
+        "ARO \u00d7 ALE",
+        "Asset value \u00d7 Exposure factor",
+        "ALE \u00f7 ARO",
+        "Probability \u00d7 MTTR"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "SLE = Asset Value \u00d7 Exposure Factor, the expected monetary loss from a single occurrence."
+    },
+    {
+      "id": "SY0-701-110",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "Annualized Loss Expectancy (ALE) equals which calculation?",
+      "options": [
+        "SLE \u00d7 ARO",
+        "SLE \u00f7 EF",
+        "ARO \u00f7 SLE",
+        "AV \u00d7 RTO"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "ALE = SLE \u00d7 ARO (annualized rate of occurrence), giving expected yearly loss."
+    },
+    {
+      "id": "SY0-701-111",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "Which risk strategy is used when an organization buys cyber insurance?",
+      "options": [
+        "Avoid",
+        "Mitigate",
+        "Transfer",
+        "Accept"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "Purchasing insurance transfers financial risk to a third party."
+    },
+    {
+      "id": "SY0-701-112",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "A 'conservative' risk appetite indicates the organization will do what?",
+      "options": [
+        "Pursue maximum risk for growth",
+        "Take on minimal risk",
+        "Ignore risk entirely",
+        "Only accept regulatory risk"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A conservative risk appetite means the organization prefers to take on little risk, versus an expansionary appetite."
+    },
+    {
+      "id": "SY0-701-113",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "Which metric expresses the maximum acceptable data loss measured in time?",
+      "options": [
+        "RTO",
+        "RPO",
+        "MTTR",
+        "MTBF"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Recovery Point Objective (RPO) defines the maximum tolerable data loss expressed as a point in time before an incident."
+    },
+    {
+      "id": "SY0-701-114",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "Which metric defines the target time to restore a service after an outage?",
+      "options": [
+        "RPO",
+        "RTO",
+        "MTBF",
+        "ARO"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Recovery Time Objective (RTO) is the target duration within which a service must be restored."
+    },
+    {
+      "id": "SY0-701-115",
+      "domain": "5.0",
+      "objective": "5.2",
+      "objective_title": "Explain elements of the risk management process",
+      "question": "A document that tracks identified risks, their owners, and thresholds is called a what?",
+      "options": [
+        "Business impact analysis",
+        "Risk register",
+        "Service-level agreement",
+        "Playbook"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A risk register records risks along with owners, key risk indicators, and thresholds for ongoing management."
+    },
+    {
+      "id": "SY0-701-116",
+      "domain": "5.0",
+      "objective": "5.3",
+      "objective_title": "Explain the processes associated with third-party risk assessment and management",
+      "question": "Which agreement is a legally binding contract defining performance metrics like uptime between a provider and customer?",
+      "options": [
+        "MOU",
+        "SLA",
+        "NDA",
+        "BPA"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A Service-Level Agreement (SLA) is a binding contract specifying measurable service levels such as uptime."
+    },
+    {
+      "id": "SY0-701-117",
+      "domain": "5.0",
+      "objective": "5.3",
+      "objective_title": "Explain the processes associated with third-party risk assessment and management",
+      "question": "Which document is a non-binding statement of intent between parties to work together?",
+      "options": [
+        "SLA",
+        "Memorandum of understanding (MOU)",
+        "Master service agreement (MSA)",
+        "Statement of work (SOW)"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "An MOU expresses mutual intent and is generally not legally binding, unlike an SLA or MSA."
+    },
+    {
+      "id": "SY0-701-118",
+      "domain": "5.0",
+      "objective": "5.3",
+      "objective_title": "Explain the processes associated with third-party risk assessment and management",
+      "question": "A clause allowing a customer to audit a vendor's security controls is called what?",
+      "options": [
+        "Conflict of interest clause",
+        "Right-to-audit clause",
+        "Non-disclosure agreement",
+        "Work order"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A right-to-audit clause grants the customer the contractual ability to assess the vendor's controls."
+    },
+    {
+      "id": "SY0-701-119",
+      "domain": "5.0",
+      "objective": "5.3",
+      "objective_title": "Explain the processes associated with third-party risk assessment and management",
+      "question": "Which document defines the specific deliverables, timeline, and scope for a particular project under a master agreement?",
+      "options": [
+        "MOA",
+        "Statement of work (SOW)",
+        "NDA",
+        "BPA"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "A Statement of Work (SOW)\u2014often paired with a work order\u2014details deliverables, scope, and schedule for specific work."
+    },
+    {
+      "id": "SY0-701-120",
+      "domain": "5.0",
+      "objective": "5.4",
+      "objective_title": "Summarize elements of effective security compliance",
+      "question": "A potential consequence of non-compliance with a regulation such as GDPR is what?",
+      "options": [
+        "Increased risk appetite",
+        "Fines and sanctions",
+        "Automatic certification",
+        "Reduced attack surface"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Non-compliance can result in fines, sanctions, reputational damage, and loss of license."
+    },
+    {
+      "id": "SY0-701-121",
+      "domain": "5.0",
+      "objective": "5.4",
+      "objective_title": "Summarize elements of effective security compliance",
+      "question": "Under privacy law, the individual whose personal data is collected is called the what?",
+      "options": [
+        "Data controller",
+        "Data subject",
+        "Data processor",
+        "Data custodian"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The data subject is the individual to whom the personal data relates."
+    },
+    {
+      "id": "SY0-701-122",
+      "domain": "5.0",
+      "objective": "5.4",
+      "objective_title": "Summarize elements of effective security compliance",
+      "question": "The privacy principle allowing individuals to request deletion of their personal data is called what?",
+      "options": [
+        "Data sovereignty",
+        "Right to be forgotten",
+        "Data retention",
+        "Attestation"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The right to be forgotten (right to erasure) lets data subjects request deletion of their personal data."
+    },
+    {
+      "id": "SY0-701-123",
+      "domain": "5.0",
+      "objective": "5.5",
+      "objective_title": "Explain types and purposes of audits and assessments",
+      "question": "A penetration test in which the tester is given full knowledge of the environment is called what?",
+      "options": [
+        "Unknown environment",
+        "Partially known environment",
+        "Known environment",
+        "Passive reconnaissance"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A known-environment (white-box) test provides the tester full information about the target."
+    },
+    {
+      "id": "SY0-701-124",
+      "domain": "5.0",
+      "objective": "5.5",
+      "objective_title": "Explain types and purposes of audits and assessments",
+      "question": "Gathering information about a target using only publicly available sources without interacting with systems is called what?",
+      "options": [
+        "Active reconnaissance",
+        "Passive reconnaissance",
+        "Offensive testing",
+        "Integrated testing"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Passive reconnaissance collects information without directly engaging the target, e.g., via OSINT."
+    },
+    {
+      "id": "SY0-701-125",
+      "domain": "5.0",
+      "objective": "5.5",
+      "objective_title": "Explain types and purposes of audits and assessments",
+      "question": "An assessment performed by the organization's own staff to check its controls is which type?",
+      "options": [
+        "Independent third-party audit",
+        "Regulatory examination",
+        "Self-assessment",
+        "Penetration test"
+      ],
+      "answer": 2,
+      "answer_letter": "C",
+      "explanation": "A self-assessment is conducted internally by the organization to evaluate its own compliance and controls."
+    },
+    {
+      "id": "SY0-701-126",
+      "domain": "5.0",
+      "objective": "5.5",
+      "objective_title": "Explain types and purposes of audits and assessments",
+      "question": "Which penetration testing team plays the role of the attacker?",
+      "options": [
+        "Defensive (blue) team",
+        "Offensive (red) team",
+        "Integrated team",
+        "Audit committee"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "The offensive/red team simulates attackers; the defensive/blue team defends; integrated efforts are sometimes called purple teaming."
+    },
+    {
+      "id": "SY0-701-127",
+      "domain": "5.0",
+      "objective": "5.6",
+      "objective_title": "Given a scenario, implement security awareness practices",
+      "question": "Running a simulated phishing email to employees and measuring click rates is part of what?",
+      "options": [
+        "Penetration testing",
+        "A phishing campaign for awareness",
+        "Vulnerability scanning",
+        "Threat hunting"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Phishing campaigns test and train users by simulating attacks and measuring/responding to results."
+    },
+    {
+      "id": "SY0-701-128",
+      "domain": "5.0",
+      "objective": "5.6",
+      "objective_title": "Given a scenario, implement security awareness practices",
+      "question": "Teaching employees to recognize tailgating, pretexting, and impersonation addresses which awareness topic?",
+      "options": [
+        "Operational security",
+        "Social engineering",
+        "Removable media",
+        "Password management"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "These are social engineering techniques; awareness training helps users recognize and resist them."
+    },
+    {
+      "id": "SY0-701-129",
+      "domain": "5.0",
+      "objective": "5.6",
+      "objective_title": "Given a scenario, implement security awareness practices",
+      "question": "Recognizing that a coworker is accessing systems at unusual hours and from unusual locations is which awareness focus?",
+      "options": [
+        "Anomalous behavior recognition",
+        "Code signing",
+        "Capacity planning",
+        "Key stretching"
+      ],
+      "answer": 0,
+      "answer_letter": "A",
+      "explanation": "Anomalous behavior recognition trains users to notice risky, unexpected, or unintentional behavior that may signal a threat."
+    },
+    {
+      "id": "SY0-701-130",
+      "domain": "5.0",
+      "objective": "5.6",
+      "objective_title": "Given a scenario, implement security awareness practices",
+      "question": "Why should security awareness training be recurring rather than one-time?",
+      "options": [
+        "To satisfy encryption requirements",
+        "To reinforce behavior and address evolving threats",
+        "To eliminate the need for technical controls",
+        "To replace incident response plans"
+      ],
+      "answer": 1,
+      "answer_letter": "B",
+      "explanation": "Recurring training reinforces good behavior and keeps users current as threats and policies evolve."
+    }
+  ]
+}
